@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi|Mica - La vida en naturaleza</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="images/logobueno.jpg" alt="Mi|Mica Logo" class="logo-img">
+                <h2>Mi|Mica</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#inicio" class="nav-link">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#modelos" class="nav-link">Modelos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#configurador" class="nav-link">Configurador</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#colaboraciones" class="nav-link">Colaboraciones</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>La vida en naturaleza</h1>
+            <h2>Casas espejo, vuelve a sentir</h2>
+            <button class="cta-button">Contacta con nosotros</button>
+        </div>
+        <div class="hero-image">
+            <div class="slider-container">
+                <img src="images/desierto.jpg" alt="Casa espejo Mi|Mica en el desierto" class="hero-house-image" id="img1" style="display: block;">
+                <img src="images/casa1.jpg" alt="Casa espejo Mi|Mica en la montaña" class="hero-house-image" id="img2" style="display: none;">
+                <img src="images/montaña.jpg" alt="Casa Mi|Mica con vista al lago" class="hero-house-image" id="img3" style="display: none;">
+                <img src="images/paisaje.jpg" alt="Casa espejo Mi|Mica en el paisaje" class="hero-house-image" id="img4" style="display: none;">
+                <div class="slider-dots">
+                    <span class="dot active" onclick="showImg(1)"></span>
+                    <span class="dot" onclick="showImg(2)"></span>
+                    <span class="dot" onclick="showImg(3)"></span>
+                    <span class="dot" onclick="showImg(4)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Vivir en armonía section -->
+        <section class="harmony-section">
+            <div class="container">
+                <h2>Vivir en armonía con el entorno</h2>
+                <h3>Vivir de forma sostenible y conectados con la naturaleza</h3>
+                <div class="harmony-image">
+                    <img src="images/interior.webp" alt="Interior Mi|Mica con vista al bosque" class="harmony-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="container">
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="images/bed.jpeg" alt="Interior de diseño Mi|Mica" class="feature-img">
+                        </div>
+                        <h3>Diseño</h3>
+                        <h4>Interiores para admirar, exteriores de película</h4>
+                        <p>Diseña tu casa a tu manera, por dentro y por fuera, y crea un espacio único donde el diseño se funde con el entorno más puro.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="images/kitchen.jpeg" alt="Interior sostenible Mi|Mica" class="feature-img">
+                        </div>
+                        <h3>Sostenible</h3>
+                        <h4>Menos es más</h4>
+                        <p>Con un mínimo impacto ambiental, crea el lugar donde te gustaría disfrutar de tu tiempo y relajarte con las vistas.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="images/nature.jpeg" alt="Naturaleza y vida silvestre" class="feature-img">
+                        </div>
+                        <h3>Conecta</h3>
+                        <h4>Vuelta a los orígenes</h4>
+                        <p>Redescubre el valor de lo esencial en un espacio diseñado para reconectar contigo mismo. Nuestras casas tienen un diseño único para ofrecerte una experiencia de vida auténtica, serena y conectada con tu entorno.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Models Section -->
+        <section id="modelos" class="models-section">
+            <div class="container">
+                <h2>Elige el modelo que más se adapte a ti</h2>
+                <h3>Modelos Mi|Mica</h3>
+                <p>En Mi|Mica ofertamos una selección variada de modelos de viviendas en formato cápsula. Además de los modelos de tamaño estándar, es posible configurar tu casa a medida. Contacta con nosotros y encontraremos el diseño que necesitas.</p>
+                
+                <div class="models-grid">
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="images/bed.jpeg" alt="Interior del modelo casa Mi|Mica" class="model-img">
+                        </div>
+                        <h4>Modelo Casa</h4>
+                        <p>24 metros cuadrados con posibilidad de modular para combinar y construir superficies de mayor tamaño.</p>
+                    </div>
+                    
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="images/casa1.jpg" alt="Modelo personalizado Mi|Mica" class="model-img">
+                        </div>
+                        <h4>Modelo Personalizado</h4>
+                        <p>Diseño a medida según tus necesidades específicas y el entorno donde se ubicará.</p>
+                    </div>
+                    
+                    <div class="model-card">
+                        <div class="model-image">
+                            <img src="images/complejo.jpg" alt="Vista aérea de múltiples casas Mi|Mica" class="model-img">
+                        </div>
+                        <h4>Comunidad Mi|Mica</h4>
+                        <p>Múltiples unidades que se integran perfectamente en el paisaje natural, creando comunidades sostenibles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Configurator Section -->
+        <section id="configurador" class="configurator-section">
+            <div class="container">
+                <h2>De nuestras fábricas hasta tu parcela</h2>
+                <h3>Configurador</h3>
+                <div class="configurator-notice">
+                    <p>El configurador no se encuentra actualmente disponible. ¡Contacta con nosotros!</p>
+                    <p>Modelos de 24 metros cuadrados, con posibilidad de modular para combinar y construir superficies de mayor tamaño.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collaborations Section -->
+        <section id="colaboraciones" class="collaborations-section">
+            <div class="container">
+                <h2>Colaboraciones</h2>
+                <div class="collaboration-options">
+                    <div class="collaboration-card">
+                        <h3>Leasing</h3>
+                        <p>Contacta con nosotros para conocer todos los detalles de nuestro modelo de Leasing.</p>
+                        <button class="contact-button">Más información</button>
+                    </div>
+                    
+                    <div class="collaboration-card">
+                        <h3>Franquiciado</h3>
+                        <p>Nuestro modelo de franquiciado ofrece la posibilidad de adquirir nuestros modelos de vivienda a un precio de entrada muy reducido a cambio de una regalía mensual, crea tu propio negocio minimizando la inversión y maximizando tu retorno. Para más información contacta con nosotros y te facilitamos un documento explicativo.</p>
+                        <button class="contact-button">Más información</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <h2>¿Estás listo para comenzar?</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@mimicahouse.com">info@mimicahouse.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+34638722973">+34 638 722 973</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+34608908806">+34 608 908 806</a>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Mi|Mica. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
